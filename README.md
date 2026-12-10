@@ -19,7 +19,7 @@
     <td width="33%" align="center">
       <img src="docs/assets/readme/characters.svg" width="52" height="52" alt="Characters" /><br />
       <strong>Characters</strong><br />
-      <sub>Three bundled pets plus your own sprite packs.</sub>
+      <sub>Five bundled pets plus your own sprite packs.</sub>
     </td>
     <td width="33%" align="center">
       <img src="docs/assets/readme/interaction.svg" width="52" height="52" alt="Greetings and reminders" /><br />
@@ -40,7 +40,12 @@ Our Pets is a standalone Electron desktop pet. It lives above your desktop witho
 
 ### Install a release
 
-Get the current Windows x64 installer or macOS zip from [GitHub Releases](https://github.com/Robben-Ge/desktop-pet/releases). Packaged builds can check GitHub Releases for updates from the Settings window.
+Open the [latest GitHub release](https://github.com/Robben-Ge/desktop-pet/releases/latest) and choose the file for your computer under **Assets**:
+
+- **Windows (x64):** download the `-win32-x64.exe` installer.
+- **Mac with Apple silicon (ARM64):** download and unzip the `-darwin-arm64.zip` archive. The release does not include an Intel Mac build.
+
+Packaged builds can check GitHub Releases for updates from the Settings window.
 
 ### Run from source
 

@@ -19,7 +19,7 @@
     <td width="33%" align="center">
       <img src="docs/assets/readme/characters.svg" width="52" height="52" alt="角色" /><br />
       <strong>角色库</strong><br />
-      <sub>内置三位桌宠，也支持导入自己的精灵图。</sub>
+      <sub>内置五位桌宠，也支持导入自己的精灵图。</sub>
     </td>
     <td width="33%" align="center">
       <img src="docs/assets/readme/interaction.svg" width="52" height="52" alt="问候和提醒" /><br />
@@ -40,7 +40,12 @@ Our Pets 是一个独立的 Electron 桌面宠物。它悬浮在桌面上，不�
 
 ### 安装发布版
 
-从 [GitHub Releases](https://github.com/Robben-Ge/desktop-pet/releases) 下载最新版 Windows x64 安装包或 macOS zip。打包后的应用可以在设置页检查 GitHub Releases 的更新。
+打开 [GitHub 最新发布页](https://github.com/Robben-Ge/desktop-pet/releases/latest)，在 **Assets** 下按电脑平台选择文件：
+
+- **Windows（x64）：** 下载以 `-win32-x64.exe` 结尾的安装包。
+- **搭载 Apple 芯片的 Mac（ARM64）：** 下载并解压以 `-darwin-arm64.zip` 结尾的文件。发布版不提供 Intel Mac 安装包。
+
+打包后的应用可以在设置页检查更新。
 
 ### 从源码运行
 
